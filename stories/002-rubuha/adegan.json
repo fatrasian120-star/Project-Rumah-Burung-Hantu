@@ -1,0 +1,2241 @@
+{
+ "ambien": {
+  "burung": false
+ },
+ "musik": false,
+ "sfx": true,
+ "scenes": [
+  {
+   "narasi": "Senja itu aku mengerek sebuah rumah kayu kecil ke puncak tiang di tengah sawah.",
+   "durasi": 5.65,
+   "cahaya": "senja",
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       -0.3,
+       0.9,
+       4.4
+      ],
+      "target": [
+       -0.3,
+       1.0,
+       0
+      ],
+      "fov": 46,
+      "aper": 0.9
+     },
+     {
+      "t": 0.55,
+      "pos": [
+       -0.2,
+       1.7,
+       6.0
+      ],
+      "target": [
+       -0.35,
+       1.9,
+       0
+      ],
+      "fov": 46,
+      "aper": 0.8
+     },
+     {
+      "t": 1,
+      "pos": [
+       -0.2,
+       2.4,
+       6.7
+      ],
+      "target": [
+       -0.4,
+       2.8,
+       0
+      ],
+      "fov": 46,
+      "aper": 0.8
+     }
+    ]
+   },
+   "aktor": [
+    {
+     "id": "hero",
+     "x": 0.52,
+     "aksi": "tarik",
+     "aksi_akhir": "diam",
+     "ganti": 0.7788,
+     "hadap": -1,
+     "yaw": -0.35,
+     "lihat_atas": {
+      "mulai": 0.0,
+      "hx": -0.3
+     }
+    }
+   ],
+   "hentak": {
+    "t": 0.6903,
+    "amp": 0.07
+   },
+   "sfx": [
+    {
+     "j": "swell",
+     "t": 0,
+     "v": 0.5
+    }
+   ],
+   "props": [
+    {
+     "jenis": "rubuha",
+     "x": 0.3,
+     "z": -0.15,
+     "tinggi": 3.3,
+     "naik": {
+      "T": 1.1,
+      "n": 4,
+      "y0": 0.55
+     },
+     "tali": {
+      "dari": "hero",
+      "lepas": 0.7876
+     }
+    }
+   ],
+   "bagian": [
+    "Senja itu aku mengerek sebuah rumah kayu kecil ke puncak tiang di tengah sawah."
+   ],
+   "jeda": 0.7,
+   "bicara": [
+    {
+     "teks": "Senja itu aku mengerek sebuah rumah kayu kecil ke puncak tiang di tengah sawah.",
+     "m": 0.0248,
+     "a": 0.8584
+    }
+   ]
+  },
+  {
+   "narasi": "Padiku baru berisi.",
+   "durasi": 2.48,
+   "cahaya": "senja",
+   "transisi": {
+    "masuk": "lebur",
+    "mdur": 0.9
+   },
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       0.1,
+       0.75,
+       4.2
+      ],
+      "target": [
+       0.15,
+       0.7,
+       0
+      ],
+      "fov": 40,
+      "aper": 1.0
+     },
+     {
+      "t": 1,
+      "pos": [
+       0.1,
+       0.8,
+       3.5
+      ],
+      "target": [
+       0.15,
+       0.75,
+       0
+      ],
+      "fov": 40,
+      "aper": 1.0
+     }
+    ]
+   },
+   "aktor": [
+    {
+     "id": "hero",
+     "x": 0.74,
+     "z": -0.2,
+     "aksi": "tolak",
+     "hadap": -1,
+     "yaw": -0.5
+    }
+   ],
+   "props": [
+    {
+     "jenis": "padi",
+     "x": 0.34,
+     "z": 0.5,
+     "skala": 1.0,
+     "berisi": true
+    },
+    {
+     "jenis": "padi",
+     "x": 0.45,
+     "z": 0.2,
+     "skala": 1.15,
+     "berisi": true
+    },
+    {
+     "jenis": "padi",
+     "x": 0.56,
+     "z": 0.45,
+     "skala": 1.0,
+     "berisi": true
+    }
+   ],
+   "bagian": [
+    "Padiku baru berisi."
+   ],
+   "jeda": 0.8,
+   "bicara": [
+    {
+     "teks": "Padiku baru berisi.",
+     "m": 0.0726,
+     "a": 0.6371
+    }
+   ]
+  },
+  {
+   "narasi": "Tapi tiap pagi, ada batang yang REBAH digerogoti tikus.",
+   "durasi": 4.18,
+   "cahaya": "pagi",
+   "transisi": {
+    "masuk": "putih",
+    "mdur": 0.45
+   },
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       0.75,
+       0.9,
+       4.8
+      ],
+      "target": [
+       0.22,
+       0.4,
+       0
+      ],
+      "fov": 42,
+      "aper": 1.0
+     },
+     {
+      "t": 1,
+      "pos": [
+       0.6,
+       0.85,
+       4.2
+      ],
+      "target": [
+       0.22,
+       0.35,
+       0
+      ],
+      "fov": 40,
+      "aper": 1.0
+     }
+    ]
+   },
+   "aktor": [
+    {
+     "id": "hero",
+     "x": 0.47,
+     "aksi": "periksa",
+     "hadap": 1,
+     "yaw": 0.6
+    }
+   ],
+   "props": [
+    {
+     "jenis": "padi",
+     "x": 0.58,
+     "z": 0.35,
+     "skala": 1.4,
+     "rebahPermanen": true,
+     "sudut": 1.0,
+     "arah": 1
+    },
+    {
+     "jenis": "padi",
+     "x": 0.66,
+     "z": 0.25,
+     "skala": 1.3,
+     "rebahPermanen": true,
+     "sudut": 1.05,
+     "arah": -1
+    },
+    {
+     "jenis": "padi",
+     "x": 0.76,
+     "z": 0.2,
+     "skala": 1.0,
+     "berisi": true
+    }
+   ],
+   "kartu": [
+    {
+     "jenis": "chip",
+     "teks": "DIGEROGOTI TIKUS",
+     "warna": "merah",
+     "x": 0.5,
+     "y": 0.12,
+     "mulai": 0.5514
+    }
+   ],
+   "bagian": [
+    "Tapi tiap pagi, ada batang yang REBAH digerogoti tikus."
+   ],
+   "jeda": 0.5,
+   "bicara": [
+    {
+     "teks": "Tapi tiap pagi, ada batang yang REBAH digerogoti tikus.",
+     "m": 0.0431,
+     "a": 0.8565
+    }
+   ]
+  },
+  {
+   "narasi": "Sawahku cuma satu hektare, dan itu seluruh nafkah keluargaku.",
+   "durasi": 4.99,
+   "sfx": [
+    {
+     "j": "naik",
+     "t": 0.04,
+     "v": 0.7
+    }
+   ],
+   "cahaya": "pagi",
+   "kabut": 0.22,
+   "transisi": {
+    "masuk": "sapu",
+    "mdur": 0.35,
+    "keluar": "sapu",
+    "kdur": 0.35
+   },
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       -0.3,
+       1.4,
+       4.2
+      ],
+      "target": [
+       -0.2,
+       1.15,
+       0
+      ],
+      "fov": 40,
+      "aper": 0.9
+     },
+     {
+      "t": 0.25,
+      "pos": [
+       -0.2,
+       3.8,
+       5.5
+      ],
+      "target": [
+       0,
+       0.9,
+       -8
+      ],
+      "fov": 42,
+      "aper": 0.6
+     },
+     {
+      "t": 1,
+      "pos": [
+       0,
+       58,
+       16
+      ],
+      "target": [
+       0,
+       0,
+       -19
+      ],
+      "fov": 44,
+      "aper": 0.1
+     }
+    ]
+   },
+   "aktor": [
+    {
+     "id": "hero",
+     "x": 0.34,
+     "aksi": "tunjuk",
+     "hadap": 1
+    }
+   ],
+   "props": [
+    {
+     "jenis": "hektar",
+     "x0": -15,
+     "x1": 15,
+     "z0": -4,
+     "z1": -34,
+     "akhir": 0.85,
+     "tebal": 0.5
+    }
+   ],
+   "kartu": [
+    {
+     "jenis": "chip",
+     "teks": "SAWAH 1 HEKTARE",
+     "warna": "kuning",
+     "x": 0.5,
+     "y": 0.09,
+     "mulai": 0.2325
+    },
+    {
+     "jenis": "chip",
+     "teks": "1 ha = 100 m × 100 m",
+     "warna": "hijau",
+     "x": 0.5,
+     "y": 0.15,
+     "mulai": 0.4972
+    }
+   ],
+   "bagian": [
+    "Sawahku cuma satu hektare,",
+    "dan itu seluruh nafkah keluargaku."
+   ],
+   "jeda": 0.6,
+   "bicara": [
+    {
+     "teks": "Sawahku cuma satu hektare,",
+     "m": 0.0361,
+     "a": 0.3307
+    },
+    {
+     "teks": "dan itu seluruh nafkah keluargaku.",
+     "m": 0.3828,
+     "a": 0.8597
+    }
+   ]
+  },
+  {
+   "narasi": "Pak Darto lewat, melihat ke atas, lalu tertawa memegangi perut.",
+   "durasi": 4.57,
+   "cahaya": "siang",
+   "transisi": {
+    "masuk": "sapu",
+    "mdur": 0.35
+   },
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       0.2,
+       1.6,
+       5.0
+      ],
+      "target": [
+       0.1,
+       1.9,
+       0
+      ],
+      "fov": 46,
+      "aper": 0.8
+     },
+     {
+      "t": 1,
+      "pos": [
+       0.25,
+       1.6,
+       4.5
+      ],
+      "target": [
+       0.15,
+       1.9,
+       0
+      ],
+      "fov": 44,
+      "aper": 0.8
+     }
+    ]
+   },
+   "aktor": [
+    {
+     "id": "hero",
+     "x": 0.47,
+     "aksi": "diam",
+     "hadap": 1,
+     "yaw": 0.5,
+     "lihat_atas": {
+      "mulai": 0.5921,
+      "hx": 0.22,
+      "looky": -0.4,
+      "hy": 0
+     }
+    },
+    {
+     "id": "pengejek",
+     "x": 1.0,
+     "aksi": "tunjuk",
+     "jalan_ke": 0.72,
+     "mulai": 0,
+     "lama": 0.2101,
+     "aksi_akhir": "perut",
+     "ganti": 0.5339,
+     "hadap": -1,
+     "yaw": -0.45,
+     "label": "Pak Darto",
+     "lihat_atas": {
+      "mulai": 0.2779,
+      "hx": -0.65,
+      "hy": 0.0
+     }
+    }
+   ],
+   "props": [
+    {
+     "jenis": "rubuha",
+     "x": 0.3,
+     "z": -0.4,
+     "tinggi": 3.3
+    }
+   ],
+   "bagian": [
+    "Pak Darto lewat,",
+    "melihat ke atas,",
+    "lalu tertawa memegangi perut."
+   ],
+   "jeda": 0.5,
+   "bicara": [
+    {
+     "teks": "Pak Darto lewat,",
+     "m": 0.0394,
+     "a": 0.2101
+    },
+    {
+     "teks": "melihat ke atas,",
+     "m": 0.2779,
+     "a": 0.4902
+    },
+    {
+     "teks": "lalu tertawa memegangi perut.",
+     "m": 0.5339,
+     "a": 0.8687
+    }
+   ]
+  },
+  {
+   "narasi": "\"Rumah buat burung? Dia bayar sewa?\"",
+   "durasi": 4.12,
+   "cahaya": "siang",
+   "kamera": "dekat",
+   "fokus": "pengejek",
+   "aktor": [
+    {
+     "id": "pengejek",
+     "x": 0.55,
+     "aksi": "perut",
+     "aksi_akhir": "tolak",
+     "ganti": 0.5922,
+     "hadap": -1,
+     "yaw": -0.35
+    }
+   ],
+   "bubble": {
+    "oleh": "pengejek",
+    "teks": "\"Rumah buat burung? Dia bayar sewa?\"",
+    "mulai": 0.0237
+   },
+   "bagian": [
+    "\"Rumah buat burung?",
+    "Dia bayar sewa?\""
+   ],
+   "jeda": 0.6,
+   "bicara": [
+    {
+     "teks": "\"Rumah buat burung?",
+     "m": 0.0437,
+     "a": 0.534
+    },
+    {
+     "teks": "Dia bayar sewa?\"",
+     "m": 0.5922,
+     "a": 0.8301
+    }
+   ]
+  },
+  {
+   "narasi": "Aku tidak membalas.",
+   "durasi": 2.55,
+   "cahaya": "siang",
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       0.1,
+       1.35,
+       4.8
+      ],
+      "target": [
+       0.12,
+       1.2,
+       0
+      ],
+      "fov": 40,
+      "aper": 0.9
+     },
+     {
+      "t": 1,
+      "pos": [
+       0.1,
+       1.35,
+       4.1
+      ],
+      "target": [
+       0.12,
+       1.2,
+       0
+      ],
+      "fov": 38,
+      "aper": 1.1
+     }
+    ]
+   },
+   "aktor": [
+    {
+     "id": "hero",
+     "x": 0.4,
+     "aksi": "diam",
+     "hadap": 1,
+     "yaw": 0.55,
+     "lihat_atas": {
+      "mulai": 0.1,
+      "hx": 0.25,
+      "looky": -0.5,
+      "hy": 0
+     }
+    },
+    {
+     "id": "pengejek",
+     "x": 0.74,
+     "aksi": "tolak",
+     "jalan_ke": 1.12,
+     "mulai": 0.5202,
+     "lama": 0.4498,
+     "hadap": -1,
+     "yaw": -0.5
+    }
+   ],
+   "bagian": [
+    "Aku tidak membalas."
+   ],
+   "jeda": 1.2,
+   "bicara": [
+    {
+     "teks": "Aku tidak membalas.",
+     "m": 0.0706,
+     "a": 0.4902
+    }
+   ]
+  },
+  {
+   "narasi": "Aku cuma berdiri di pematang, menatap pintu kecil di atas sana.",
+   "durasi": 4.72,
+   "cahaya": {
+    "dari": "siang",
+    "ke": "senja",
+    "k0": 0,
+    "k1": 1
+   },
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       0.9,
+       0.9,
+       7.0
+      ],
+      "target": [
+       -0.1,
+       2.0,
+       0
+      ],
+      "fov": 50,
+      "aper": 0.9
+     },
+     {
+      "t": 1,
+      "pos": [
+       0.6,
+       0.9,
+       6.2
+      ],
+      "target": [
+       -0.15,
+       2.3,
+       0
+      ],
+      "fov": 46,
+      "aper": 0.9
+     }
+    ]
+   },
+   "aktor": [
+    {
+     "id": "hero",
+     "x": 0.56,
+     "aksi": "diam",
+     "hadap": -1,
+     "yaw": -0.6,
+     "lihat_atas": {
+      "mulai": 0.3475,
+      "hx": -0.45,
+      "hy": 0.0
+     }
+    }
+   ],
+   "props": [
+    {
+     "jenis": "rubuha",
+     "x": 0.3,
+     "z": -0.4,
+     "tinggi": 3.3
+    }
+   ],
+   "bagian": [
+    "Aku cuma berdiri di pematang, menatap pintu kecil di atas sana."
+   ],
+   "jeda": 0.9,
+   "bicara": [
+    {
+     "teks": "Aku cuma berdiri di pematang, menatap pintu kecil di atas sana.",
+     "m": 0.0381,
+     "a": 0.7881
+    }
+   ]
+  },
+  {
+   "narasi": "Seminggu berlalu, rumah itu masih kosong, dan Pak Darto tertawa lebih KERAS.",
+   "durasi": 6.16,
+   "cahaya": "pagi",
+   "transisi": {
+    "masuk": "lebur",
+    "mdur": 1.0
+   },
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       0.25,
+       1.7,
+       6.5
+      ],
+      "target": [
+       -0.2,
+       1.9,
+       0
+      ],
+      "fov": 46,
+      "aper": 0.8
+     },
+     {
+      "t": 1,
+      "pos": [
+       0.15,
+       1.8,
+       6.0
+      ],
+      "target": [
+       -0.2,
+       2.0,
+       0
+      ],
+      "fov": 46,
+      "aper": 0.8
+     }
+    ]
+   },
+   "aktor": [
+    {
+     "id": "pengejek",
+     "x": 0.74,
+     "aksi": "tolak",
+     "hadap": -1,
+     "yaw": -0.45,
+     "label": "Pak Darto",
+     "aksi_akhir": "tertawa",
+     "ganti": 0.626
+    },
+    {
+     "id": "hero",
+     "x": 0.45,
+     "aksi": "diam",
+     "hadap": -1,
+     "yaw": -0.5,
+     "lihat_atas": {
+      "mulai": 0.1,
+      "hx": -0.45
+     }
+    }
+   ],
+   "props": [
+    {
+     "jenis": "rubuha",
+     "x": 0.3,
+     "z": -0.4,
+     "tinggi": 3.3
+    }
+   ],
+   "kartu": [
+    {
+     "jenis": "chip",
+     "teks": "MINGGU 1",
+     "warna": "kuning",
+     "x": 0.5,
+     "y": 0.09,
+     "mulai": 0.05
+    }
+   ],
+   "bagian": [
+    "Seminggu berlalu,",
+    "rumah itu masih kosong,",
+    "dan Pak Darto tertawa lebih KERAS."
+   ],
+   "jeda": 0.6,
+   "bicara": [
+    {
+     "teks": "Seminggu berlalu,",
+     "m": 0.0292,
+     "a": 0.1932
+    },
+    {
+     "teks": "rumah itu masih kosong,",
+     "m": 0.2386,
+     "a": 0.4789
+    },
+    {
+     "teks": "dan Pak Darto tertawa lebih KERAS.",
+     "m": 0.5179,
+     "a": 0.8864
+    }
+   ]
+  },
+  {
+   "narasi": "Dua minggu berlalu, tikus makin berani menggerogoti padiku.",
+   "durasi": 4.48,
+   "cahaya": "malam",
+   "transisi": {
+    "masuk": "lebur",
+    "mdur": 1.0
+   },
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       1.0,
+       1.25,
+       3.8
+      ],
+      "target": [
+       0.45,
+       0.18,
+       0.1
+      ],
+      "fov": 40,
+      "aper": 1.0
+     },
+     {
+      "t": 1,
+      "pos": [
+       0.9,
+       1.15,
+       3.3
+      ],
+      "target": [
+       0.45,
+       0.18,
+       0.1
+      ],
+      "fov": 38,
+      "aper": 1.0
+     }
+    ]
+   },
+   "aktor": [],
+   "props": [
+    {
+     "jenis": "padi",
+     "x": 0.56,
+     "z": -0.05,
+     "skala": 0.75,
+     "rebah": 0.5806,
+     "sudut": 1.25,
+     "arah": 1,
+     "berisi": true
+    },
+    {
+     "jenis": "padi",
+     "x": 0.7,
+     "z": -0.05,
+     "skala": 0.75,
+     "rebah": 0.7154,
+     "sudut": 1.25,
+     "arah": 1,
+     "berisi": true
+    },
+    {
+     "jenis": "tikus",
+     "skala": 1.7,
+     "warna": "#8f8076",
+     "terang": 0.22,
+     "kunci": [
+      {
+       "t": 0,
+       "p": [
+        1.0,
+        -0.5
+       ],
+       "mode": "lari"
+      },
+      {
+       "t": 0.3638,
+       "p": [
+        0.6,
+        0.15
+       ],
+       "mode": "makan",
+       "yaw": 3.14
+      },
+      {
+       "t": 1,
+       "p": [
+        0.6,
+        0.15
+       ],
+       "mode": "makan",
+       "yaw": 3.14
+      }
+     ]
+    },
+    {
+     "jenis": "tikus",
+     "skala": 1.7,
+     "warna": "#8f8076",
+     "terang": 0.22,
+     "kunci": [
+      {
+       "t": 0,
+       "p": [
+        1.15,
+        -0.2
+       ],
+       "mode": "lari"
+      },
+      {
+       "t": 0.5806,
+       "p": [
+        0.74,
+        0.1
+       ],
+       "mode": "makan",
+       "yaw": 3.3
+      },
+      {
+       "t": 1,
+       "p": [
+        0.74,
+        0.1
+       ],
+       "mode": "makan",
+       "yaw": 3.3
+      }
+     ]
+    }
+   ],
+   "kartu": [
+    {
+     "jenis": "chip",
+     "teks": "MINGGU 2",
+     "warna": "merah",
+     "x": 0.5,
+     "y": 0.09,
+     "mulai": 0.05
+    }
+   ],
+   "bagian": [
+    "Dua minggu berlalu,",
+    "tikus makin berani menggerogoti padiku."
+   ],
+   "jeda": 0.6,
+   "bicara": [
+    {
+     "teks": "Dua minggu berlalu,",
+     "m": 0.0402,
+     "a": 0.2902
+    },
+    {
+     "teks": "tikus makin berani menggerogoti padiku.",
+     "m": 0.3638,
+     "a": 0.8437
+    }
+   ]
+  },
+  {
+   "narasi": "Orang sekampung mulai menggeleng, kasihan melihatku.",
+   "durasi": 4.24,
+   "cahaya": "pagi",
+   "transisi": {
+    "masuk": "sapu",
+    "mdur": 0.3
+   },
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       0,
+       1.5,
+       6.2
+      ],
+      "target": [
+       0,
+       1.2,
+       0
+      ],
+      "fov": 44,
+      "aper": 0.8
+     },
+     {
+      "t": 1,
+      "pos": [
+       0.1,
+       1.45,
+       5.6
+      ],
+      "target": [
+       0,
+       1.15,
+       0
+      ],
+      "fov": 42,
+      "aper": 0.8
+     }
+    ]
+   },
+   "aktor": [
+    {
+     "id": "hero",
+     "x": 0.5,
+     "z": 0.9,
+     "aksi": "diam",
+     "hadap": -1,
+     "yaw": -0.6,
+     "lihat_atas": {
+      "mulai": 0.1,
+      "hx": 0.18,
+      "looky": -0.35,
+      "hy": 0,
+      "senyum": -0.4
+     }
+    },
+    {
+     "id": "warga1",
+     "x": 1.0,
+     "aksi": "keranjang",
+     "jalan_ke": 0.1,
+     "mulai": 0,
+     "lama": 0.85,
+     "z": -0.55,
+     "noleh": {
+      "mulai": 0.1
+     },
+     "geleng": {
+      "mulai": 0.2972
+     }
+    },
+    {
+     "id": "warga2",
+     "x": -0.05,
+     "aksi": "bahu",
+     "jalan_ke": 0.95,
+     "mulai": 0.05,
+     "lama": 0.85,
+     "z": -0.8,
+     "noleh": {
+      "mulai": 0.1
+     },
+     "geleng": {
+      "mulai": 0.3372
+     }
+    },
+    {
+     "id": "warga3",
+     "x": 1.0,
+     "aksi": "diam",
+     "jalan_ke": 0.2,
+     "mulai": 0.2,
+     "lama": 0.75,
+     "skala": 0.8,
+     "z": -0.65,
+     "noleh": {
+      "mulai": 0.1
+     },
+     "geleng": {
+      "mulai": 0.3772
+     }
+    }
+   ],
+   "props": [
+    {
+     "jenis": "rubuha",
+     "x": 0.3,
+     "z": -0.4,
+     "tinggi": 3.3
+    }
+   ],
+   "bagian": [
+    "Orang sekampung mulai menggeleng,",
+    "kasihan melihatku."
+   ],
+   "jeda": 0.9,
+   "bicara": [
+    {
+     "teks": "Orang sekampung mulai menggeleng,",
+     "m": 0.0425,
+     "a": 0.4245
+    },
+    {
+     "teks": "kasihan melihatku.",
+     "m": 0.4835,
+     "a": 0.7642
+    }
+   ]
+  },
+  {
+   "narasi": "Sampai suatu malam, sesosok bayangan putih melintas di atas sawah.",
+   "durasi": 5.07,
+   "sfx": [
+    {
+     "j": "jerit",
+     "t": 0.4993,
+     "v": 0.4
+    }
+   ],
+   "cahaya": "malam",
+   "transisi": {
+    "masuk": "iris",
+    "mdur": 0.6,
+    "ix": 78,
+    "iy": 28
+   },
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       0.3,
+       1.5,
+       6.7
+      ],
+      "target": [
+       -0.1,
+       2.6,
+       0
+      ],
+      "fov": 46,
+      "aper": 0.8
+     },
+     {
+      "t": 1,
+      "pos": [
+       0.2,
+       1.6,
+       6.5
+      ],
+      "target": [
+       -0.15,
+       2.8,
+       0
+      ],
+      "fov": 46,
+      "aper": 0.8
+     }
+    ]
+   },
+   "aktor": [
+    {
+     "id": "hero",
+     "x": 0.68,
+     "aksi": "diam",
+     "hadap": -1,
+     "yaw": -0.6,
+     "lihat_atas": {
+      "mulai": 0.25,
+      "hx": -0.45
+     }
+    }
+   ],
+   "props": [
+    {
+     "jenis": "rubuha",
+     "x": 0.3,
+     "z": -0.4,
+     "tinggi": 3.3
+    },
+    {
+     "jenis": "hantu",
+     "kunci": [
+      {
+       "t": 0.2123,
+       "p": [
+        1.3,
+        4.3,
+        -5.8
+       ],
+       "mode": "terbang"
+      },
+      {
+       "t": 0.5861,
+       "p": [
+        0.78,
+        3.7,
+        -2.9
+       ],
+       "mode": "meluncur"
+      },
+      {
+       "t": 1,
+       "p": [
+        0.4,
+        3.9,
+        -0.4
+       ],
+       "mode": "meluncur"
+      }
+     ],
+     "muncul": 0.2123
+    }
+   ],
+   "bagian": [
+    "Sampai suatu malam, sesosok bayangan putih melintas di atas sawah."
+   ],
+   "jeda": 0.9,
+   "bicara": [
+    {
+     "teks": "Sampai suatu malam, sesosok bayangan putih melintas di atas sawah.",
+     "m": 0.0355,
+     "a": 0.8028
+    }
+   ]
+  },
+  {
+   "narasi": "Kamu tahu, burung hantu tidak bisa MEMBANGUN sarangnya sendiri.",
+   "durasi": 4.3,
+   "sfx": [
+    {
+     "j": "bulu",
+     "t": 0.3815,
+     "v": 0.7
+    },
+    {
+     "j": "bulu",
+     "t": 0.6298,
+     "v": 0.7
+    }
+   ],
+   "cahaya": "malam",
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       0.55,
+       4.0,
+       4.2
+      ],
+      "target": [
+       -0.55,
+       3.9,
+       0
+      ],
+      "fov": 36,
+      "aper": 1.4
+     },
+     {
+      "t": 1,
+      "pos": [
+       0.35,
+       4.0,
+       3.3
+      ],
+      "target": [
+       -0.55,
+       3.9,
+       0
+      ],
+      "fov": 36,
+      "aper": 1.4
+     }
+    ]
+   },
+   "aktor": [],
+   "props": [
+    {
+     "jenis": "rubuha",
+     "x": 0.3,
+     "z": -0.4,
+     "tinggi": 3.3
+    },
+    {
+     "jenis": "hantu",
+     "kepala": [
+      {
+       "t": 0,
+       "y": 0
+      },
+      {
+       "t": 0.3815,
+       "y": 1.25
+      },
+      {
+       "t": 0.6298,
+       "y": -1.25
+      },
+      {
+       "t": 1,
+       "y": 0
+      }
+     ],
+     "kunci": [
+      {
+       "t": 0,
+       "p": [
+        0.3,
+        4.62,
+        -0.05
+       ],
+       "mode": "hinggap",
+       "yaw": -1.5708
+      },
+      {
+       "t": 1,
+       "p": [
+        0.3,
+        4.62,
+        -0.05
+       ],
+       "mode": "hinggap",
+       "yaw": -1.5708
+      }
+     ]
+    }
+   ],
+   "kartu": [
+    {
+     "jenis": "chip",
+     "teks": "TIDAK BISA BUAT SARANG",
+     "warna": "kuning",
+     "x": 0.5,
+     "y": 0.12,
+     "mulai": 0.3815
+    }
+   ],
+   "bagian": [
+    "Kamu tahu,",
+    "burung hantu tidak bisa MEMBANGUN sarangnya sendiri."
+   ],
+   "jeda": 0.5,
+   "bicara": [
+    {
+     "teks": "Kamu tahu,",
+     "m": 0.0419,
+     "a": 0.1767
+    },
+    {
+     "teks": "burung hantu tidak bisa MEMBANGUN sarangnya sendiri.",
+     "m": 0.2395,
+     "a": 0.8605
+    }
+   ]
+  },
+  {
+   "narasi": "Ia butuh rumah yang sudah jadi.",
+   "durasi": 2.83,
+   "cahaya": "malam",
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       2.0,
+       3.9,
+       5.8
+      ],
+      "target": [
+       -0.5,
+       3.7,
+       0.2
+      ],
+      "fov": 40,
+      "aper": 1.0
+     },
+     {
+      "t": 1,
+      "pos": [
+       1.7,
+       3.85,
+       5.2
+      ],
+      "target": [
+       -0.55,
+       3.7,
+       0.2
+      ],
+      "fov": 38,
+      "aper": 1.0
+     }
+    ]
+   },
+   "aktor": [],
+   "props": [
+    {
+     "jenis": "rubuha",
+     "x": 0.3,
+     "z": -0.4,
+     "tinggi": 3.3
+    },
+    {
+     "jenis": "hantu",
+     "lenyap": 0.6766,
+     "kunci": [
+      {
+       "t": 0,
+       "p": [
+        1.0,
+        4.5,
+        0.9
+       ],
+       "mode": "mendarat"
+      },
+      {
+       "t": 0.2302,
+       "p": [
+        0.3,
+        3.92,
+        0.44
+       ],
+       "mode": "hinggap",
+       "yaw": 1.5
+      },
+      {
+       "t": 0.3668,
+       "p": [
+        0.3,
+        3.92,
+        0.44
+       ],
+       "mode": "terbang",
+       "yaw": 1.5
+      },
+      {
+       "t": 0.6466,
+       "p": [
+        0.3,
+        3.72,
+        0.05
+       ],
+       "mode": "hinggap",
+       "yaw": 1.5
+      }
+     ]
+    }
+   ],
+   "kartu": [
+    {
+     "jenis": "chip",
+     "teks": "RUMAH JADI = SARANG",
+     "warna": "hijau",
+     "x": 0.5,
+     "y": 0.12,
+     "mulai": 0.3968
+    }
+   ],
+   "bagian": [
+    "Ia butuh rumah yang sudah jadi."
+   ],
+   "jeda": 0.9,
+   "bicara": [
+    {
+     "teks": "Ia butuh rumah yang sudah jadi.",
+     "m": 0.0636,
+     "a": 0.6466
+    }
+   ]
+  },
+  {
+   "narasi": "Sayapnya terbang tanpa suara, jadi tikus tidak sempat kabur.",
+   "durasi": 4.71,
+   "cahaya": "malam",
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       0.3,
+       1.0,
+       7.0
+      ],
+      "target": [
+       -0.05,
+       1.35,
+       -0.2
+      ],
+      "fov": 54,
+      "aper": 0.8
+     },
+     {
+      "t": 1,
+      "pos": [
+       0.35,
+       0.95,
+       6.6
+      ],
+      "target": [
+       0.05,
+       1.2,
+       -0.2
+      ],
+      "fov": 52,
+      "aper": 0.8
+     }
+    ]
+   },
+   "aktor": [],
+   "props": [
+    {
+     "jenis": "rubuha",
+     "x": 0.3,
+     "z": -0.4,
+     "tinggi": 3.3
+    },
+    {
+     "jenis": "tikus",
+     "skala": 1.9,
+     "warna": "#b8a79a",
+     "terang": 0.4,
+     "kunci": [
+      {
+       "t": 0,
+       "p": [
+        0.66,
+        -0.15
+       ],
+       "mode": "makan",
+       "yaw": 3.14
+      },
+      {
+       "t": 0.6794,
+       "p": [
+        0.66,
+        -0.15
+       ],
+       "mode": "kaget",
+       "yaw": 3.14
+      },
+      {
+       "t": 1,
+       "p": [
+        0.66,
+        -0.15
+       ],
+       "mode": "kaget",
+       "yaw": 3.14
+      }
+     ],
+     "hilang": 0.7358
+    },
+    {
+     "jenis": "hantu",
+     "bawa": 0.7358,
+     "kunci": [
+      {
+       "t": 0,
+       "p": [
+        0.3,
+        3.95,
+        0.3
+       ],
+       "mode": "terbang"
+      },
+      {
+       "t": 0.2028,
+       "p": [
+        0.47,
+        2.9,
+        0.5
+       ],
+       "mode": "meluncur"
+      },
+      {
+       "t": 0.4055,
+       "p": [
+        0.57,
+        1.9,
+        0.2
+       ],
+       "mode": "meluncur"
+      },
+      {
+       "t": 0.6794,
+       "p": [
+        0.62,
+        1.2,
+        -0.05
+       ],
+       "mode": "sambar"
+      },
+      {
+       "t": 0.7358,
+       "p": [
+        0.665,
+        0.38,
+        -0.13
+       ],
+       "mode": "terbang"
+      },
+      {
+       "t": 1,
+       "p": [
+        0.48,
+        1.9,
+        -1.4
+       ],
+       "mode": "terbang"
+      }
+     ]
+    }
+   ],
+   "kartu": [
+    {
+     "jenis": "chip",
+     "teks": "TERBANG TANPA SUARA",
+     "warna": "biru",
+     "x": 0.5,
+     "y": 0.12,
+     "mulai": 0.1542
+    }
+   ],
+   "bagian": [
+    "Sayapnya terbang tanpa suara,",
+    "jadi tikus tidak sempat kabur."
+   ],
+   "jeda": 0.6,
+   "bicara": [
+    {
+     "teks": "Sayapnya terbang tanpa suara,",
+     "m": 0.0382,
+     "a": 0.4055
+    },
+    {
+     "teks": "jadi tikus tidak sempat kabur.",
+     "m": 0.4501,
+     "a": 0.8514
+    }
+   ]
+  },
+  {
+   "narasi": "Seekor burung hantu bisa memangsa dua sampai lima tikus tiap malam.",
+   "durasi": 5.17,
+   "cahaya": "malam",
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       0.3,
+       1.0,
+       7.2
+      ],
+      "target": [
+       0.05,
+       1.35,
+       -0.2
+      ],
+      "fov": 54,
+      "aper": 0.8
+     },
+     {
+      "t": 1,
+      "pos": [
+       0.3,
+       0.95,
+       6.8
+      ],
+      "target": [
+       0.1,
+       1.25,
+       -0.2
+      ],
+      "fov": 52,
+      "aper": 0.8
+     }
+    ]
+   },
+   "aktor": [],
+   "props": [
+    {
+     "jenis": "rubuha",
+     "x": 0.3,
+     "z": -0.4,
+     "tinggi": 3.3
+    },
+    {
+     "jenis": "tikus",
+     "skala": 1.9,
+     "warna": "#b8a79a",
+     "terang": 0.4,
+     "kunci": [
+      {
+       "t": 0,
+       "p": [
+        0.5,
+        -0.13
+       ],
+       "mode": "makan",
+       "yaw": 3.14
+      },
+      {
+       "t": 1,
+       "p": [
+        0.5,
+        -0.13
+       ],
+       "mode": "makan",
+       "yaw": 3.14
+      }
+     ],
+     "hilang": 0.4656
+    },
+    {
+     "jenis": "tikus",
+     "skala": 1.9,
+     "warna": "#b8a79a",
+     "terang": 0.4,
+     "kunci": [
+      {
+       "t": 0,
+       "p": [
+        0.66,
+        -0.15
+       ],
+       "mode": "makan",
+       "yaw": 3.14
+      },
+      {
+       "t": 1,
+       "p": [
+        0.66,
+        -0.15
+       ],
+       "mode": "makan",
+       "yaw": 3.14
+      }
+     ],
+     "hilang": 0.6091
+    },
+    {
+     "jenis": "tikus",
+     "skala": 1.9,
+     "warna": "#b8a79a",
+     "terang": 0.4,
+     "kunci": [
+      {
+       "t": 0,
+       "p": [
+        0.8,
+        -0.13
+       ],
+       "mode": "makan",
+       "yaw": 3.14
+      },
+      {
+       "t": 1,
+       "p": [
+        0.8,
+        -0.13
+       ],
+       "mode": "makan",
+       "yaw": 3.14
+      }
+     ],
+     "hilang": 0.7168
+    },
+    {
+     "jenis": "hantu",
+     "bawa": 0.4656,
+     "kunci": [
+      {
+       "t": 0,
+       "p": [
+        0.32,
+        3.9,
+        0.3
+       ],
+       "mode": "terbang"
+      },
+      {
+       "t": 0.3495,
+       "p": [
+        0.465,
+        1.4,
+        -0.1
+       ],
+       "mode": "sambar"
+      },
+      {
+       "t": 0.4656,
+       "p": [
+        0.505,
+        0.38,
+        -0.13
+       ],
+       "mode": "terbang"
+      },
+      {
+       "t": 0.493,
+       "p": [
+        0.625,
+        1.4,
+        -0.1
+       ],
+       "mode": "sambar"
+      },
+      {
+       "t": 0.6091,
+       "p": [
+        0.665,
+        0.38,
+        -0.13
+       ],
+       "mode": "terbang"
+      },
+      {
+       "t": 0.6291,
+       "p": [
+        0.765,
+        1.4,
+        -0.1
+       ],
+       "mode": "sambar"
+      },
+      {
+       "t": 0.7168,
+       "p": [
+        0.805,
+        0.38,
+        -0.13
+       ],
+       "mode": "terbang"
+      },
+      {
+       "t": 0.93,
+       "p": [
+        0.34,
+        3.7,
+        0.2
+       ],
+       "mode": "mendarat"
+      },
+      {
+       "t": 1,
+       "p": [
+        0.3,
+        3.92,
+        0.44
+       ],
+       "mode": "hinggap",
+       "yaw": 1.5
+      }
+     ]
+    }
+   ],
+   "kartu": [
+    {
+     "jenis": "chip",
+     "teks": "2–5 TIKUS TIAP MALAM",
+     "warna": "kuning",
+     "x": 0.5,
+     "y": 0.12,
+     "mulai": 0.0548
+    }
+   ],
+   "bagian": [
+    "Seekor burung hantu bisa memangsa dua sampai lima tikus tiap malam."
+   ],
+   "jeda": 0.9,
+   "bicara": [
+    {
+     "teks": "Seekor burung hantu bisa memangsa dua sampai lima tikus tiap malam.",
+     "m": 0.0348,
+     "a": 0.8066
+    }
+   ]
+  },
+  {
+   "narasi": "Sebulan kemudian, panenku naik, seperti di Karawang, Jawa Barat:",
+   "durasi": 4.42,
+   "sfx": [
+    {
+     "j": "chime",
+     "t": 0.3778,
+     "v": 0.5
+    }
+   ],
+   "cahaya": "pagi",
+   "transisi": {
+    "masuk": "putih",
+    "mdur": 0.5
+   },
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       0.15,
+       1.9,
+       6.6
+      ],
+      "target": [
+       -0.1,
+       2.1,
+       0
+      ],
+      "fov": 46,
+      "aper": 0.8
+     },
+     {
+      "t": 1,
+      "pos": [
+       0.1,
+       1.85,
+       5.8
+      ],
+      "target": [
+       -0.1,
+       2.1,
+       0
+      ],
+      "fov": 44,
+      "aper": 0.8
+     }
+    ]
+   },
+   "aktor": [
+    {
+     "id": "hero",
+     "x": 0.52,
+     "aksi": "senang",
+     "hadap": 1,
+     "yaw": 0.3
+    }
+   ],
+   "props": [
+    {
+     "jenis": "rubuha",
+     "x": 0.3,
+     "z": -0.4,
+     "tinggi": 3.3
+    },
+    {
+     "jenis": "padi",
+     "x": 0.22,
+     "z": 1.6,
+     "skala": 1.2,
+     "berisi": true
+    },
+    {
+     "jenis": "padi",
+     "x": 0.8,
+     "z": 1.5,
+     "skala": 1.2,
+     "berisi": true
+    }
+   ],
+   "kartu": [
+    {
+     "jenis": "chip",
+     "teks": "SEBULAN KEMUDIAN",
+     "warna": "hijau",
+     "x": 0.5,
+     "y": 0.09,
+     "mulai": 0.05
+    },
+    {
+     "jenis": "chip",
+     "teks": "KARAWANG, JAWA BARAT",
+     "warna": "biru",
+     "x": 0.5,
+     "y": 0.15,
+     "mulai": 0.644
+    }
+   ],
+   "bagian": [
+    "Sebulan kemudian, panenku naik,",
+    "seperti di Karawang, Jawa Barat:"
+   ],
+   "jeda": 0.5,
+   "bicara": [
+    {
+     "teks": "Sebulan kemudian, panenku naik,",
+     "m": 0.0407,
+     "a": 0.4774
+    },
+    {
+     "teks": "seperti di Karawang, Jawa Barat:",
+     "m": 0.5339,
+     "a": 0.8643
+    }
+   ]
+  },
+  {
+   "narasi": "1,1 TON lebih banyak per hektare.",
+   "durasi": 3.26,
+   "cahaya": "pagi",
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       0.1,
+       1.85,
+       5.8
+      ],
+      "target": [
+       -0.1,
+       2.1,
+       0
+      ],
+      "fov": 44,
+      "aper": 0.8
+     },
+     {
+      "t": 1,
+      "pos": [
+       0.1,
+       1.8,
+       5.4
+      ],
+      "target": [
+       -0.1,
+       2.1,
+       0
+      ],
+      "fov": 42,
+      "aper": 0.8
+     }
+    ]
+   },
+   "aktor": [
+    {
+     "id": "hero",
+     "x": 0.52,
+     "aksi": "senang",
+     "hadap": 1,
+     "yaw": 0.3
+    }
+   ],
+   "props": [
+    {
+     "jenis": "rubuha",
+     "x": 0.3,
+     "z": -0.4,
+     "tinggi": 3.3
+    },
+    {
+     "jenis": "teks",
+     "x": 0.5,
+     "teks": "+1,1 TON",
+     "sub": "per hektare",
+     "anim": "muncul",
+     "mulai": 0.0552
+    }
+   ],
+   "kartu": [
+    {
+     "jenis": "vs",
+     "kiri": {
+      "judul": "Tanpa rubuha",
+      "sub": "6,1 ton/ha",
+      "ikon": "tikus",
+      "tanda": "silang"
+     },
+     "kanan": {
+      "judul": "Ada rubuha",
+      "sub": "7,2 ton/ha",
+      "ikon": "hantu",
+      "tanda": "cek"
+     },
+     "mulai": 0.1943,
+     "y": 0.66
+    }
+   ],
+   "bagian": [
+    "1,1 TON lebih banyak per hektare."
+   ],
+   "jeda": 0.6,
+   "bicara": [
+    {
+     "teks": "1,1 TON lebih banyak per hektare.",
+     "m": 0.0552,
+     "a": 0.7853
+    }
+   ]
+  },
+  {
+   "narasi": "Sore itu Pak Darto datang memanggul papan kayu, dan bertanya ukuran PINTUNYA.",
+   "durasi": 6.14,
+   "cahaya": "senja",
+   "transisi": {
+    "masuk": "putih",
+    "mdur": 0.45
+   },
+   "kamera": {
+    "kunci": [
+     {
+      "t": 0,
+      "pos": [
+       0.1,
+       1.9,
+       6.3
+      ],
+      "target": [
+       -0.1,
+       2.2,
+       0
+      ],
+      "fov": 46,
+      "aper": 0.8
+     },
+     {
+      "t": 1,
+      "pos": [
+       0.25,
+       2.15,
+       7.1
+      ],
+      "target": [
+       -0.1,
+       2.3,
+       0
+      ],
+      "fov": 46,
+      "aper": 0.8
+     }
+    ]
+   },
+   "aktor": [
+    {
+     "id": "hero",
+     "x": 0.5,
+     "aksi": "diam",
+     "hadap": 1,
+     "yaw": 0.3,
+     "lihat_atas": {
+      "mulai": 0.1,
+      "hx": -0.3,
+      "looky": 0.5,
+      "hy": 0,
+      "senyum": 0.9
+     }
+    },
+    {
+     "id": "pengejek",
+     "x": 1.02,
+     "aksi": "bahu_papan",
+     "jalan_ke": 0.74,
+     "mulai": 0,
+     "lama": 0.4732,
+     "aksi_akhir": "ukur",
+     "ganti": 0.4801,
+     "hadap": -1,
+     "yaw": -0.45,
+     "label": "Pak Darto"
+    }
+   ],
+   "props": [
+    {
+     "jenis": "rubuha",
+     "x": 0.3,
+     "z": -0.4,
+     "tinggi": 3.3
+    },
+    {
+     "jenis": "hantu",
+     "skala": 0.85,
+     "kunci": [
+      {
+       "t": 0,
+       "p": [
+        0.3,
+        3.5,
+        0.2
+       ],
+       "mode": "hinggap",
+       "yaw": -1.5708
+      },
+      {
+       "t": 1,
+       "p": [
+        0.3,
+        3.5,
+        0.2
+       ],
+       "mode": "hinggap",
+       "yaw": -1.5708
+      }
+     ],
+     "kepala": [
+      {
+       "t": 0,
+       "y": 0.0
+      },
+      {
+       "t": 0.5,
+       "y": 0.45
+      },
+      {
+       "t": 1,
+       "y": -0.2
+      }
+     ]
+    }
+   ],
+   "bubble": {
+    "oleh": "pengejek",
+    "teks": "\"Pintunya berapa senti?\"",
+    "mulai": 0.5808
+   },
+   "bagian": [
+    "Sore itu Pak Darto datang memanggul papan kayu, dan bertanya ukuran PINTUNYA."
+   ],
+   "jeda": 1.4,
+   "bicara": [
+    {
+     "teks": "Sore itu Pak Darto datang memanggul papan kayu, dan bertanya ukuran PINTUNYA.",
+     "m": 0.0293,
+     "a": 0.7557
+    }
+   ]
+  }
+ ],
+ "voice": "suara/narasi.wav"
+}

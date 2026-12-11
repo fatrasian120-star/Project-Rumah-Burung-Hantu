@@ -1,0 +1,1 @@
+{ "name": "cerita-engine", "private": true, "description": "Renderer 3D (Playwright + Chromium software-GL)", "dependencies": { "playwright": "1.49.1" } }

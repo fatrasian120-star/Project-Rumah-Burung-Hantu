@@ -1,0 +1,2 @@
+# Langkah 1-2 tidak butuh dependensi. Langkah render nanti: pillow, numpy (+ ffmpeg di sistem)
+pytest

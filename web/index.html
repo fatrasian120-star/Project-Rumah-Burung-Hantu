@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><title>cerita-engine 3D</title>
+<style>
+@font-face{font-family:Poppins;font-weight:700;src:url(fonts/Poppins-Bold.ttf)}
+@font-face{font-family:Poppins;font-weight:300;src:url(fonts/Poppins-Light.ttf)}
+@font-face{font-family:Anton;src:url(fonts/Anton-Regular.ttf)}
+@font-face{font-family:Hand;src:url(fonts/ComicRelief-Bold.ttf)}
+*{box-sizing:border-box}
+html,body{margin:0;background:#000;overflow:hidden}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000}
+#gl{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#fxc{position:absolute;left:0;top:0;pointer-events:none}
+#ui{position:absolute;left:0;top:0;width:1080px;height:1920px;font-family:Poppins,sans-serif;font-weight:700}
+#ui>*{position:absolute;left:0;top:0}
+.cap{color:#fff;white-space:nowrap;text-align:center;font-family:Poppins;font-weight:700;letter-spacing:.5px;-webkit-text-stroke:14px #1b1530;paint-order:stroke fill;filter:drop-shadow(0 6px 0 rgba(0,0,0,.35))}
+.cap.hot{color:#ffd93b}
+.bubble{background:#fff;border:7px solid #1b1530;border-radius:46px;padding:26px 40px;color:#1b1530;font-size:56px;line-height:1.18;text-align:center;max-width:720px;box-shadow:0 10px 0 rgba(0,0,0,.28)}
+.bubble i{position:absolute;bottom:-26px;width:42px;height:42px;background:#fff;border-right:7px solid #1b1530;border-bottom:7px solid #1b1530;transform:translateX(-50%) rotate(45deg)}
+.tag{background:#fff3d2;border:5px solid #2a1830;border-radius:18px;padding:6px 24px;font-size:38px;color:#2a1830;white-space:nowrap;box-shadow:0 6px 0 rgba(0,0,0,.3);letter-spacing:1px}
+.tag.merah,.chip.merah{background:#e5483f;color:#fff}.tag.hijau,.chip.hijau{background:#8be07f}.tag.kuning,.chip.kuning{background:#ffd62e}.tag.biru{background:#7fc2f0}
+.chip{background:#fff3d2;border:6px solid #2a1830;border-radius:20px;padding:10px 34px;font-size:50px;color:#2a1830;white-space:nowrap;box-shadow:0 8px 0 rgba(0,0,0,.3);letter-spacing:1.5px}
+.emote{white-space:nowrap;color:#fff;font-size:76px;-webkit-text-stroke:12px #1b1530;paint-order:stroke fill;font-family:Poppins}
+.emote.ex{font-family:Anton;font-size:190px;color:#ffd62e}
+.dot{width:24px;height:24px;border-radius:50%;background:#fff;border:5px solid #2a1830}
+.burst{width:600px;height:600px;filter:drop-shadow(0 14px 0 rgba(0,0,0,.28))}
+.burst svg{position:absolute;left:0;top:0;width:100%;height:100%}
+.burst b{position:absolute;left:0;right:0;top:34%;text-align:center;font-family:Anton;font-weight:400;font-size:138px;line-height:1;color:#2a1830}
+.burst small{position:absolute;left:0;right:0;top:67%;text-align:center;font-size:42px;color:#2a1830}
+.stat{background:#fff7e0;border:8px solid #2a1830;border-radius:30px;padding:26px 50px;text-align:center;box-shadow:0 14px 0 rgba(0,0,0,.3)}
+.stat .sn{font-family:Anton;font-weight:400;font-size:150px;line-height:1.05;color:#1f7a3c}.stat .sl{font-size:42px;color:#2a1830}.stat .ss{font-weight:300;font-size:28px;color:#6b5a50;margin-top:8px}
+.vs{width:1080px;display:flex;justify-content:center;align-items:center;gap:36px;padding:0 40px}
+.vcard{position:relative;width:440px;background:#fff7e0;border:8px solid #2a1830;border-radius:30px;padding:30px 24px 26px;text-align:center;box-shadow:0 12px 0 rgba(0,0,0,.3)}
+.vcard.r{background:#e8ffe6}.vic{width:170px;height:130px;margin:0 auto 10px}.vic svg,.vmk svg{width:100%;height:100%}
+.vcard h3{margin:0;font-size:48px;color:#2a1830}.vcard p{margin:8px 0 0;font-size:34px;color:#4a3a46;font-weight:300}.vmk{position:absolute;top:-38px;right:-26px;width:96px;height:96px}
+.vvs{position:absolute;left:50%;top:50%;margin:-70px 0 0 -70px;width:140px;height:140px;border-radius:50%;background:#ffd62e;border:7px solid #2a1830;font-family:Anton;font-weight:400;font-size:84px;line-height:128px;text-align:center;color:#2a1830;z-index:3}
+.note{width:900px;height:1180px;background:repeating-linear-gradient(#fbf5e1 0 58px,#bcd0e8 58px 60px);border-radius:14px;box-shadow:0 36px 70px rgba(0,0,0,.5);padding:64px 60px 30px 150px;font-family:Hand;color:#2a1f3a;transform-origin:50% 50%}
+.note:before{content:"";position:absolute;left:112px;top:0;bottom:0;width:4px;background:#e56a6a;opacity:.55}
+.rings{position:absolute;left:18px;top:40px;display:flex;flex-direction:column;gap:70px}
+.rings span{display:block;width:84px;height:34px;border-radius:30px;background:linear-gradient(#888,#ddd 45%,#777);border:3px solid #333;box-shadow:inset 0 0 0 6px #aaa}
+.note h2{margin:0;font-size:70px;color:#2a46a8;line-height:1.1}.note .ul{width:420px;height:22px;margin-bottom:26px}
+.steps{display:flex;flex-direction:column;align-items:flex-start}
+.st{display:flex;align-items:center;gap:34px;min-height:150px}.si{width:150px;height:120px;flex:none}.si svg{width:100%;height:100%}.stx{font-size:50px;line-height:1.15;max-width:560px}
+.arr{width:150px;height:62px;display:flex;justify-content:center}.arr svg{width:42px;height:62px}
+.foot{position:absolute;right:58px;bottom:52px;background:#ffe66b;padding:22px 34px;font-size:46px;transform:rotate(3deg);box-shadow:0 10px 0 rgba(0,0,0,.18);max-width:560px;text-align:center;color:#2a1f3a}
+</style></head>
+<body><div id="stage">
+<canvas id="gl" width="720" height="1280"></canvas>
+<div id="tr" style="position:absolute;left:0;top:0;width:1080px;height:1920px;pointer-events:none;opacity:0"></div>
+<canvas id="fxc" width="1080" height="1920"></canvas>
+<div id="ui"></div></div>
+<script src="lib.js"></script><script src="gfx.js"></script><script src="char.js"></script><script src="aksi.js"></script><script src="world.js"></script><script src="props.js"></script><script src="hewan.js"></script><script src="efek.js"></script><script src="ui.js"></script><script src="main.js"></script>
+</body></html>

@@ -1,0 +1,54 @@
+{
+ "set": "sawah",
+ "tokoh": {
+  "hero": {
+   "kulit": "#ebbb8f",
+   "warna": "#3f7a8c",
+   "celana": "#4b3b2e",
+   "rambut": "#1a1520",
+   "gayaRambut": "rapi",
+   "topi": "caping",
+   "kumis": false,
+   "lengan": "pendek"
+  },
+  "pengejek": {
+   "kulit": "#d49a6c",
+   "warna": "#cdbf9d",
+   "celana": "#2f2a33",
+   "rambut": "#222",
+   "topi": "peci",
+   "jenggot": true,
+   "sarung": "coklat",
+   "lengan": "panjang"
+  },
+  "warga1": {
+   "kulit": "#e0a878",
+   "warna": "#d9577a",
+   "celana": "#3a2f40",
+   "rambut": "#222",
+   "topi": "kerudung",
+   "warna_topi": "#3f9c6a",
+   "sarung": "coklat",
+   "lengan": "panjang"
+  },
+  "warga2": {
+   "kulit": "#c98d5e",
+   "warna": "#a8362f",
+   "celana": "#3d3a45",
+   "rambut": "#1b1b1b",
+   "gayaRambut": "pendek",
+   "topi": "caping",
+   "kemeja": "kotak",
+   "kumis": true,
+   "lengan": "pendek"
+  },
+  "warga3": {
+   "kulit": "#e4b48a",
+   "warna": "#f2c744",
+   "celana": "#3b5aa0",
+   "rambut": "#2b1d16",
+   "gayaRambut": "jambul",
+   "lengan": "pendek"
+  }
+ }
+}
