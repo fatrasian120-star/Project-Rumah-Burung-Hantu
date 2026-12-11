@@ -1,0 +1,51 @@
+name: unzip
+
+# Mengekstrak berkas zip yang sudah Anda upload ke root repo, lalu meng-commit isinya.
+# Jalankan: tab Actions -> "unzip" -> Run workflow (isi nama zip).
+# CATATAN: GitHub melarang token bawaan membuat/ubah berkas di .github/workflows.
+#   - Tanpa secret PAT_TOKEN : isi zip diekstrak KECUALI folder .github/workflows (tambahkan render-paralel.yml secara manual).
+#   - Dengan secret PAT_TOKEN (Personal Access Token, scope "repo" + "workflow"): semua berkas, termasuk workflow, diekstrak.
+on:
+  workflow_dispatch:
+    inputs:
+      zip:
+        description: "Nama berkas zip di root repo"
+        default: "cerita-engine-v6.zip"
+      hapus_zip:
+        description: "Hapus berkas zip setelah diekstrak? (true/false)"
+        default: "true"
+
+permissions:
+  contents: write
+
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.PAT_TOKEN || github.token }}
+      - name: Ekstrak dan commit
+        env:
+          ZIP: ${{ inputs.zip }}
+          HAPUS: ${{ inputs.hapus_zip }}
+          ADA_PAT: ${{ secrets.PAT_TOKEN != '' }}
+        run: |
+          set -e
+          test -f "$ZIP" || { echo "Berkas $ZIP tidak ditemukan di root repo"; ls; exit 1; }
+          rm -rf /tmp/x && mkdir /tmp/x && unzip -q -o "$ZIP" -d /tmp/x
+          n=$(ls -A /tmp/x | wc -l)
+          if [ "$n" = "1" ] && [ -d "/tmp/x/$(ls -A /tmp/x)" ]; then src="/tmp/x/$(ls -A /tmp/x)"; else src=/tmp/x; fi
+          if [ "$ADA_PAT" = "true" ]; then
+            rsync -a "$src"/ ./
+          else
+            echo "::notice::PAT_TOKEN tidak ada: folder .github/workflows dilewati. Tambahkan render-paralel.yml lewat web (Add file > Create new file)."
+            rsync -a --exclude '.github/workflows' "$src"/ ./
+          fi
+          [ "$HAPUS" = "true" ] && git rm -q --cached "$ZIP" 2>/dev/null && rm -f "$ZIP" || true
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && { echo "Tidak ada perubahan"; exit 0; }
+          git commit -m "Ekstrak $ZIP"
+          git push
