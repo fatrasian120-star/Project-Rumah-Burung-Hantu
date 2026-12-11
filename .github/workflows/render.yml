@@ -1,0 +1,114 @@
+name: render-paralel
+
+# Render video 1080x1920 (30 fps) secara PARALEL: tiap job merender potongan frame, lalu satu job menggabung + mencampur suara.
+# Hanya cerita TERBARU (folder stories/NNN-* bernomor tertinggi) yang dirender; cerita lama TIDAK ikut dirender.
+# Jalankan: tab Actions -> "render-paralel" -> Run workflow.
+on:
+  workflow_dispatch:
+    inputs:
+      cerita:
+        description: "Kosongkan = cerita terbaru otomatis (disarankan). Cerita lama ditolak."
+        default: ""
+      fps:
+        description: "Frame per detik"
+        default: "30"
+      frame_per_job:
+        description: "Maks frame per job (2521 frame / 130 = 20 job paralel)"
+        default: "130"
+
+jobs:
+  siapkan:
+    runs-on: ubuntu-latest
+    outputs:
+      matriks: ${{ steps.m.outputs.matriks }}
+      cerita: ${{ steps.c.outputs.cerita }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Dependensi
+        run: |
+          sudo apt-get update -y && sudo apt-get install -y ffmpeg
+          pip install numpy scipy pillow
+      - name: Pilih cerita terbaru (cerita lama diblokir)
+        id: c
+        run: python -m engine.siapkan "${{ inputs.cerita }}" --pilih
+      - name: Cek naskah & storyboard
+        run: |
+          python -m engine.naskah ${{ steps.c.outputs.cerita }}/naskah.md
+          python -m engine.cli cek-storyboard ${{ steps.c.outputs.cerita }}/storyboard.json
+          python -m engine.cli sinkron ${{ steps.c.outputs.cerita }}
+      - name: Susun matriks potongan frame
+        id: m
+        run: python -m engine.siapkan ${{ steps.c.outputs.cerita }} --fps ${{ inputs.fps }} --chunk ${{ inputs.frame_per_job }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sb-env
+          path: out/sb_env.json
+
+  render:
+    needs: siapkan
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix: ${{ fromJson(needs.siapkan.outputs.matriks) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - uses: actions/download-artifact@v4
+        with:
+          name: sb-env
+          path: out
+      - name: Dependensi (Playwright + Chromium + ffmpeg)
+        run: |
+          sudo apt-get update -y && sudo apt-get install -y ffmpeg
+          npm install --no-save playwright@1.49.1
+          npx playwright install --with-deps chromium
+      - name: Render frame ${{ matrix.a }}-${{ matrix.b }}
+        env:
+          FPS: ${{ inputs.fps }}
+          DSF: "1"
+        run: node web/render.js rentang out/sb_env.json clip-${{ matrix.id }}.mp4 ${{ matrix.a }} ${{ matrix.b }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: clip-${{ matrix.id }}
+          path: clip-${{ matrix.id }}.mp4
+          retention-days: 3
+
+  gabung:
+    needs: [siapkan, render]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Dependensi
+        run: |
+          sudo apt-get update -y && sudo apt-get install -y ffmpeg
+          pip install numpy scipy pillow
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: clip-*
+          merge-multiple: true
+          path: klip
+      - name: Gabung klip (urut) + campur narasi & efek suara
+        env:
+          CERITA: ${{ needs.siapkan.outputs.cerita }}
+        run: |
+          mkdir -p out
+          ls klip/clip-*.mp4 | sort | sed "s|^|file '$PWD/|; s|$|'|" > out/daftar.txt
+          cat out/daftar.txt
+          ffmpeg -y -v error -f concat -safe 0 -i out/daftar.txt -c copy out/video-senyap.mp4
+          python -m engine.cli sfx "$CERITA" out/sfx.wav
+          ffmpeg -y -v error -i out/video-senyap.mp4 -i "$CERITA/suara/narasi.wav" -i out/sfx.wav \
+            -filter_complex "[1:a]loudnorm=I=-16:TP=-1.5:LRA=7,aresample=44100,asplit=2[n1][n2];[2:a]volume=0.8[s];[s][n1]sidechaincompress=threshold=0.02:ratio=5:attack=15:release=350[sd];[n2][sd]amix=inputs=2:normalize=0:duration=longest,alimiter=limit=0.95[a]" \
+            -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart out/video-final-1080p.mp4
+          ffprobe -v error -show_entries stream=width,height,r_frame_rate:format=duration -of default=nw=1 out/video-final-1080p.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video-final-1080p
+          path: out/video-final-1080p.mp4
+          retention-days: 14
